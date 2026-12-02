@@ -287,7 +287,7 @@ try:
     # -----------------------------------------------------
 
     with tab2:
-        st.subheader("Detalle por categoría y subcategoría")
+        st.subheader("Detalle individual de ventas")
 
         detalle = get_detail(
             years_filter,
@@ -299,12 +299,14 @@ try:
         if not detalle.empty:
             detalle = detalle.rename(
                 columns={
+                    "order_id": "ID de pedido",
+                    "fecha": "Fecha",
+                    "cliente": "Cliente",
                     "categoria": "Categoría",
                     "sub_categoria": "Subcategoría",
-                    "cantidad_ventas": "Registros de venta",
-                    "ventas_totales": "Ventas totales",
-                    "ganancia_total": "Ganancia total",
-                    "descuento_promedio": "Descuento promedio",
+                    "ciudad": "Ciudad",
+                    "region": "Región",
+                    "ventas": "Ventas",
                 }
             )
 
@@ -315,7 +317,7 @@ try:
             )
 
             st.download_button(
-                "⬇️ Descargar detalle en CSV",
+                "Descargar detalle en CSV",
                 data=detalle.to_csv(
                     index=False
                 ).encode("utf-8-sig"),
@@ -327,7 +329,6 @@ try:
             st.info(
                 "No hay registros para los filtros seleccionados."
             )
-
 except Exception as error:
     st.error("No se pudo cargar el dashboard.")
     st.exception(error)

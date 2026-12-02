@@ -116,22 +116,25 @@ def get_sales_by_month(years, months, categories, regions):
     )
 
 
+
 def get_detail(years, months, categories, regions):
     query = f"""
         SELECT
-            p.categoria,
-            p.sub_categoria,
-            COUNT(*) AS cantidad_ventas,
-            SUM(f.sales) AS ventas_totales,
-            SUM(f.profit) AS ganancia_total,
-            AVG(f.discount) AS descuento_promedio
+            f.order_id AS order_id,
+            d.fecha AS fecha,
+            c.customer_name AS cliente,
+            p.categoria AS categoria,
+            p.sub_categoria AS sub_categoria,
+            u.ciudad AS ciudad,
+            u.region AS region,
+            f.sales AS ventas
         FROM fact_ventas f
         JOIN dim_fecha d ON f.id_fecha = d.id_fecha
         JOIN dim_producto p ON f.id_producto = p.id_producto
         JOIN dim_ubicacion u ON f.id_ubicacion = u.id_ubicacion
+        JOIN dim_cliente c ON f.id_cliente = c.id_cliente
         WHERE {_where_filters()}
-        GROUP BY p.categoria, p.sub_categoria
-        ORDER BY ventas_totales DESC
+        ORDER BY d.fecha DESC, f.id_venta
     """
     return read_sql(
         query, _params(years, months, categories, regions)

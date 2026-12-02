@@ -1,0 +1,464 @@
+﻿ID de pedido,Fecha,Cliente,Categoría,Subcategoría,Ciudad,Región,Ventas
+OD1321,2018-12-29,Surya,Bakery,Biscuits,Chennai,South,955.0
+OD571,2018-12-28,Muneer,Bakery,Cakes,Kanyakumari,East,979.0
+OD572,2018-12-28,Hussain,Bakery,Breads & Buns,Tirunelveli,East,1362.0
+OD573,2018-12-28,James,Bakery,Biscuits,Bodi,East,1626.0
+OD6891,2018-12-28,Ridhesh,Bakery,Biscuits,Perambalur,West,932.0
+OD3538,2018-12-25,Peer,Bakery,Breads & Buns,Perambalur,Central,1290.0
+OD3560,2018-12-25,Ganesh,Bakery,Cakes,Ramanadhapuram,Central,1854.0
+OD4890,2018-12-25,Suresh,Bakery,Biscuits,Madurai,South,1958.0
+OD8993,2018-12-25,Muneer,Bakery,Breads & Buns,Madurai,South,1284.0
+OD7808,2018-12-24,Anu,Bakery,Cakes,Dharmapuri,West,2204.0
+OD883,2018-12-23,Arvind,Bakery,Breads & Buns,Theni,West,2137.0
+OD4226,2018-12-23,Ganesh,Bakery,Breads & Buns,Cumbum,South,1736.0
+OD5976,2018-12-23,Jonas,Bakery,Breads & Buns,Salem,East,898.0
+OD6627,2018-12-23,Veena,Bakery,Breads & Buns,Nagercoil,Central,1382.0
+OD4227,2018-12-22,Vinne,Bakery,Cakes,Ramanadhapuram,South,758.0
+OD8618,2018-12-22,Jackson,Bakery,Breads & Buns,Tirunelveli,South,1453.0
+OD4360,2018-12-21,Veronica,Bakery,Biscuits,Bodi,West,816.0
+OD8437,2018-12-21,Jackson,Bakery,Biscuits,Krishnagiri,Central,1852.0
+OD7187,2018-12-20,Roshan,Bakery,Breads & Buns,Cumbum,East,894.0
+OD2001,2018-12-19,Amy,Bakery,Breads & Buns,Nagercoil,West,1158.0
+OD2218,2018-12-19,Muneer,Bakery,Biscuits,Ramanadhapuram,South,1090.0
+OD3934,2018-12-18,Yadav,Bakery,Breads & Buns,Viluppuram,East,532.0
+OD1567,2018-12-17,Sundar,Bakery,Cakes,Salem,East,1558.0
+OD7705,2018-12-17,Alan,Bakery,Biscuits,Dindigul,West,1609.0
+OD8809,2018-12-17,Sharon,Bakery,Cakes,Bodi,West,2243.0
+OD5572,2018-12-15,Ram,Bakery,Biscuits,Nagercoil,West,1919.0
+OD9291,2018-12-14,Veronica,Bakery,Biscuits,Namakkal,East,2299.0
+OD4415,2018-12-13,Ravi,Bakery,Biscuits,Karur,West,2092.0
+OD6028,2018-12-13,Harish,Bakery,Breads & Buns,Kanyakumari,East,902.0
+OD237,2018-12-11,Shah,Bakery,Cakes,Bodi,West,650.0
+OD3372,2018-12-11,Ravi,Bakery,Breads & Buns,Viluppuram,Central,866.0
+OD4338,2018-12-11,Hussain,Bakery,Biscuits,Krishnagiri,West,1019.0
+OD4463,2018-12-11,Ravi,Bakery,Biscuits,Dindigul,West,1472.0
+OD9148,2018-12-11,Yusuf,Bakery,Biscuits,Krishnagiri,Central,2254.0
+OD9756,2018-12-11,Sabeela,Bakery,Breads & Buns,Coimbatore,West,1995.0
+OD9850,2018-12-11,Ridhesh,Bakery,Breads & Buns,Krishnagiri,Central,898.0
+OD1598,2018-12-10,Jackson,Bakery,Cakes,Ooty,East,1118.0
+OD2093,2018-12-10,Sudha,Bakery,Breads & Buns,Viluppuram,East,1441.0
+OD7881,2018-12-10,Sheeba,Bakery,Breads & Buns,Cumbum,Central,552.0
+OD8824,2018-12-10,Willams,Bakery,Cakes,Pudukottai,West,1418.0
+OD4459,2018-12-08,Sabeela,Bakery,Biscuits,Perambalur,West,950.0
+OD6504,2018-12-08,Adavan,Bakery,Biscuits,Nagercoil,East,1010.0
+OD3020,2018-12-06,Anu,Bakery,Cakes,Coimbatore,West,2144.0
+OD2724,2018-12-05,Krithika,Bakery,Breads & Buns,Tenkasi,East,655.0
+OD6609,2018-12-05,Hussain,Bakery,Cakes,Coimbatore,Central,922.0
+OD7587,2018-12-05,Veronica,Bakery,Biscuits,Karur,West,1457.0
+OD7648,2018-12-05,James,Bakery,Biscuits,Pudukottai,West,1721.0
+OD2766,2018-12-04,Amy,Bakery,Cakes,Salem,East,1967.0
+OD4125,2018-12-03,Roshan,Bakery,Biscuits,Perambalur,South,2031.0
+OD880,2018-11-30,Vidya,Bakery,Cakes,Salem,East,2195.0
+OD9874,2018-11-30,Vinne,Bakery,Biscuits,Madurai,East,1752.0
+OD4515,2018-11-28,Verma,Bakery,Biscuits,Ramanadhapuram,West,1221.0
+OD914,2018-11-27,Mathew,Bakery,Cakes,Tenkasi,Central,1404.0
+OD2839,2018-11-27,Amrish,Bakery,Biscuits,Dindigul,East,1733.0
+OD5599,2018-11-27,Ram,Bakery,Biscuits,Trichy,West,979.0
+OD512,2018-11-26,Shah,Bakery,Breads & Buns,Ramanadhapuram,Central,898.0
+OD7372,2018-11-26,Verma,Bakery,Breads & Buns,Theni,East,2449.0
+OD7440,2018-11-26,Surya,Bakery,Breads & Buns,Perambalur,South,960.0
+OD1902,2018-11-25,Alan,Bakery,Breads & Buns,Ooty,West,1262.0
+OD4316,2018-11-25,Adavan,Bakery,Breads & Buns,Tenkasi,West,771.0
+OD5244,2018-11-25,Suresh,Bakery,Biscuits,Nagercoil,Central,1099.0
+OD3127,2018-11-24,Hussain,Bakery,Breads & Buns,Dharmapuri,West,1916.0
+OD3794,2018-11-24,Muneer,Bakery,Breads & Buns,Namakkal,East,799.0
+OD6019,2018-11-24,Jackson,Bakery,Breads & Buns,Ooty,East,1230.0
+OD6490,2018-11-24,Vince,Bakery,Biscuits,Vellore,Central,765.0
+OD7072,2018-11-24,Suresh,Bakery,Cakes,Vellore,Central,1259.0
+OD8022,2018-11-24,Sharon,Bakery,Biscuits,Ramanadhapuram,South,2458.0
+OD8213,2018-11-24,Ravi,Bakery,Biscuits,Namakkal,East,951.0
+OD5646,2018-11-23,Harish,Bakery,Breads & Buns,Trichy,Central,643.0
+OD1808,2018-11-21,Esther,Bakery,Biscuits,Trichy,West,2429.0
+OD561,2018-11-20,Yadav,Bakery,Breads & Buns,Perambalur,West,1551.0
+OD1644,2018-11-20,Akash,Bakery,Biscuits,Nagercoil,East,632.0
+OD1663,2018-11-20,Haseena,Bakery,Biscuits,Coimbatore,East,1367.0
+OD548,2018-11-19,Komal,Bakery,Cakes,Bodi,East,888.0
+OD6493,2018-11-18,Adavan,Bakery,Cakes,Viluppuram,Central,1251.0
+OD4228,2018-11-17,Mathew,Bakery,Biscuits,Tenkasi,South,584.0
+OD5298,2018-11-17,Sheeba,Bakery,Cakes,Virudhunagar,East,1054.0
+OD5479,2018-11-17,Veronica,Bakery,Biscuits,Pudukottai,South,521.0
+OD8248,2018-11-17,Harish,Bakery,Breads & Buns,Cumbum,South,1650.0
+OD1838,2018-11-16,Muneer,Bakery,Cakes,Nagercoil,West,1565.0
+OD4577,2018-11-16,Veronica,Bakery,Cakes,Bodi,West,745.0
+OD9879,2018-11-16,Roshan,Bakery,Breads & Buns,Namakkal,East,1192.0
+OD1780,2018-11-15,Malik,Bakery,Biscuits,Coimbatore,South,1834.0
+OD1781,2018-11-15,Ramesh,Bakery,Cakes,Ramanadhapuram,South,1636.0
+OD2939,2018-11-13,Suresh,Bakery,Breads & Buns,Virudhunagar,South,1914.0
+OD390,2018-11-12,Shree,Bakery,Biscuits,Coimbatore,East,2282.0
+OD391,2018-11-12,Jonas,Bakery,Breads & Buns,Karur,East,2294.0
+OD7891,2018-11-12,Peer,Bakery,Cakes,Ooty,Central,1150.0
+OD2624,2018-11-11,Verma,Bakery,Breads & Buns,Kanyakumari,Central,2284.0
+OD8508,2018-11-11,Sudeep,Bakery,Breads & Buns,Vellore,West,1961.0
+OD2560,2018-11-09,Sharon,Bakery,Biscuits,Namakkal,West,2002.0
+OD2674,2018-11-09,Sudha,Bakery,Biscuits,Coimbatore,Central,1856.0
+OD2891,2018-11-09,Ganesh,Bakery,Breads & Buns,Tenkasi,South,829.0
+OD6812,2018-11-09,Yusuf,Bakery,Breads & Buns,Tirunelveli,West,747.0
+OD8459,2018-11-09,Mathew,Bakery,Breads & Buns,Karur,West,1417.0
+OD8372,2018-11-07,Willams,Bakery,Biscuits,Vellore,West,1384.0
+OD3121,2018-11-06,Esther,Bakery,Cakes,Namakkal,West,505.0
+OD8425,2018-11-06,Vidya,Bakery,Breads & Buns,Tirunelveli,West,2030.0
+OD8818,2018-11-06,Aditi,Bakery,Cakes,Ramanadhapuram,West,860.0
+OD9155,2018-11-05,Shah,Bakery,Biscuits,Viluppuram,Central,889.0
+OD4562,2018-11-04,Shah,Bakery,Cakes,Tenkasi,West,1559.0
+OD1131,2018-10-30,Yadav,Bakery,Breads & Buns,Dindigul,West,1831.0
+OD1909,2018-10-30,Mathew,Bakery,Cakes,Cumbum,West,905.0
+OD3866,2018-10-30,Sharon,Bakery,Biscuits,Ramanadhapuram,East,1489.0
+OD4545,2018-10-30,Aditi,Bakery,Cakes,Bodi,West,1640.0
+OD5365,2018-10-30,Krithika,Bakery,Cakes,Namakkal,East,1406.0
+OD8770,2018-10-30,Ganesh,Bakery,Breads & Buns,Virudhunagar,South,2155.0
+OD2927,2018-10-28,Mathew,Bakery,Breads & Buns,Ooty,South,831.0
+OD9771,2018-10-27,Adavan,Bakery,Breads & Buns,Ramanadhapuram,Central,1029.0
+OD3933,2018-10-26,Adavan,Bakery,Breads & Buns,Trichy,East,1984.0
+OD1017,2018-10-24,Amrish,Bakery,Breads & Buns,Perambalur,Central,1178.0
+OD5184,2018-10-23,Jackson,Bakery,Breads & Buns,Pudukottai,Central,2078.0
+OD6009,2018-10-23,Harish,Bakery,Cakes,Karur,East,1536.0
+OD6325,2018-10-23,Akash,Bakery,Cakes,Kanyakumari,East,2066.0
+OD1150,2018-10-22,Sundar,Bakery,Breads & Buns,Viluppuram,Central,1857.0
+OD6231,2018-10-22,Suresh,Bakery,Breads & Buns,Madurai,West,1245.0
+OD9104,2018-10-22,Esther,Bakery,Breads & Buns,Karur,Central,1383.0
+OD527,2018-10-21,Sheeba,Bakery,Cakes,Trichy,South,2236.0
+OD6947,2018-10-21,Veronica,Bakery,Biscuits,Chennai,Central,691.0
+OD9372,2018-10-21,Amrish,Bakery,Biscuits,Dindigul,East,1642.0
+OD455,2018-10-20,Ramesh,Bakery,Biscuits,Coimbatore,East,2417.0
+OD4072,2018-10-20,Ravi,Bakery,Biscuits,Ramanadhapuram,South,568.0
+OD423,2018-10-19,Malik,Bakery,Breads & Buns,Namakkal,East,1356.0
+OD396,2018-10-17,Sheeba,Bakery,Cakes,Kanyakumari,East,1838.0
+OD7612,2018-10-15,Aditi,Bakery,Biscuits,Trichy,West,2479.0
+OD8313,2018-10-13,Vince,Bakery,Cakes,Coimbatore,West,1323.0
+OD8335,2018-10-13,Yadav,Bakery,Biscuits,Pudukottai,West,997.0
+OD2474,2018-10-12,Jonas,Bakery,Cakes,Salem,East,1541.0
+OD6870,2018-10-11,Adavan,Bakery,Breads & Buns,Bodi,West,2196.0
+OD7956,2018-10-11,Veronica,Bakery,Breads & Buns,Krishnagiri,West,1825.0
+OD2456,2018-10-09,James,Bakery,Breads & Buns,Kanyakumari,East,732.0
+OD2616,2018-10-09,Krithika,Bakery,Cakes,Nagercoil,Central,864.0
+OD9194,2018-10-09,Surya,Bakery,Breads & Buns,Namakkal,Central,1845.0
+OD9181,2018-10-07,Kumar,Bakery,Cakes,Coimbatore,Central,2246.0
+OD859,2018-10-04,Amrish,Bakery,Biscuits,Namakkal,East,1141.0
+OD5836,2018-10-04,Esther,Bakery,Cakes,Perambalur,South,1944.0
+OD1495,2018-10-03,James,Bakery,Cakes,Dindigul,Central,2252.0
+OD8045,2018-10-03,Akash,Bakery,Biscuits,Krishnagiri,West,606.0
+OD8596,2018-10-03,Kumar,Bakery,Breads & Buns,Tenkasi,East,597.0
+OD6436,2018-09-30,Vince,Bakery,Biscuits,Bodi,West,1339.0
+OD985,2018-09-29,Veena,Bakery,Biscuits,Krishnagiri,Central,2494.0
+OD8817,2018-09-28,Krithika,Bakery,Breads & Buns,Nagercoil,West,1495.0
+OD8832,2018-09-28,Yusuf,Bakery,Breads & Buns,Ramanadhapuram,West,590.0
+OD6551,2018-09-26,Krithika,Bakery,Cakes,Dindigul,West,2371.0
+OD718,2018-09-24,Arvind,Bakery,Breads & Buns,Namakkal,East,2146.0
+OD2036,2018-09-24,Amy,Bakery,Cakes,Theni,Central,561.0
+OD8090,2018-09-24,Jonas,Bakery,Cakes,Cumbum,Central,1178.0
+OD8091,2018-09-24,Hafiz,Bakery,Cakes,Theni,Central,905.0
+OD1997,2018-09-23,James,Bakery,Cakes,Ramanadhapuram,West,596.0
+OD4305,2018-09-23,Ravi,Bakery,Cakes,Kanyakumari,West,1312.0
+OD4748,2018-09-23,Haseena,Bakery,Breads & Buns,Karur,West,1199.0
+OD7116,2018-09-22,Sharon,Bakery,Biscuits,Pudukottai,Central,2150.0
+OD8460,2018-09-22,Vince,Bakery,Biscuits,Chennai,Central,933.0
+OD9284,2018-09-22,Aditi,Bakery,Breads & Buns,Dharmapuri,East,501.0
+OD4239,2018-09-21,Veena,Bakery,Cakes,Chennai,South,1179.0
+OD1608,2018-09-20,Malik,Bakery,Cakes,Krishnagiri,East,2134.0
+OD3619,2018-09-20,Vinne,Bakery,Breads & Buns,Bodi,East,1851.0
+OD3800,2018-09-20,Shah,Bakery,Cakes,Pudukottai,East,1394.0
+OD3756,2018-09-19,Esther,Bakery,Breads & Buns,Karur,East,1171.0
+OD4660,2018-09-19,Hussain,Bakery,Breads & Buns,Krishnagiri,West,2399.0
+OD4791,2018-09-19,Sundar,Bakery,Biscuits,Tenkasi,West,694.0
+OD7655,2018-09-19,Hussain,Bakery,Breads & Buns,Pudukottai,West,1899.0
+OD8305,2018-09-19,Malik,Bakery,Biscuits,Vellore,West,1738.0
+OD8356,2018-09-19,Akash,Bakery,Breads & Buns,Pudukottai,West,1983.0
+OD8864,2018-09-19,Harish,Bakery,Breads & Buns,Madurai,East,1385.0
+OD7488,2018-09-18,James,Bakery,Breads & Buns,Salem,South,1013.0
+OD6869,2018-09-17,Jonas,Bakery,Breads & Buns,Ramanadhapuram,West,571.0
+OD276,2018-09-16,Amrish,Bakery,Cakes,Pudukottai,West,744.0
+OD9342,2018-09-16,Vince,Bakery,Cakes,Dindigul,East,2436.0
+OD9238,2018-09-15,Ravi,Bakery,Breads & Buns,Cumbum,East,1214.0
+OD9863,2018-09-15,Sundar,Bakery,Biscuits,Viluppuram,East,570.0
+OD1070,2018-09-14,Ganesh,Bakery,Breads & Buns,Ooty,East,784.0
+OD2203,2018-09-14,Krithika,Bakery,Biscuits,Kanyakumari,East,2041.0
+OD269,2018-09-12,Adavan,Bakery,Cakes,Dharmapuri,East,1507.0
+OD2631,2018-09-12,Ganesh,Bakery,Cakes,Vellore,Central,1248.0
+OD5077,2018-09-12,Mathew,Bakery,Biscuits,Theni,South,565.0
+OD6913,2018-09-12,Anu,Bakery,Breads & Buns,Coimbatore,Central,1258.0
+OD5731,2018-09-11,Ramesh,Bakery,Biscuits,Vellore,West,1322.0
+OD6186,2018-09-11,Akash,Bakery,Biscuits,Dharmapuri,West,2207.0
+OD6639,2018-09-11,Kumar,Bakery,Biscuits,Perambalur,East,2252.0
+OD8276,2018-09-11,Arvind,Bakery,Biscuits,Dindigul,West,1656.0
+OD9937,2018-09-11,Jonas,Bakery,Biscuits,Virudhunagar,South,664.0
+OD3883,2018-09-10,Akash,Bakery,Biscuits,Dharmapuri,East,996.0
+OD4160,2018-09-09,Esther,Bakery,Breads & Buns,Pudukottai,South,1809.0
+OD7675,2018-09-09,Veronica,Bakery,Cakes,Nagercoil,West,2178.0
+OD3766,2018-09-07,Ram,Bakery,Cakes,Coimbatore,East,2031.0
+OD4079,2018-09-06,Arutra,Bakery,Breads & Buns,Virudhunagar,South,2102.0
+OD6268,2018-09-06,Surya,Bakery,Biscuits,Vellore,Central,2427.0
+OD5696,2018-09-05,Ram,Bakery,Biscuits,Bodi,South,1106.0
+OD966,2018-09-04,Yusuf,Bakery,Cakes,Chennai,East,2432.0
+OD968,2018-09-04,Sabeela,Bakery,Breads & Buns,Dindigul,East,2229.0
+OD969,2018-09-04,Rumaiza,Bakery,Cakes,Ramanadhapuram,East,1120.0
+OD2270,2018-09-04,Roshan,Bakery,Breads & Buns,Vellore,South,1052.0
+OD2646,2018-09-04,Shah,Bakery,Biscuits,Nagercoil,Central,1595.0
+OD5405,2018-08-31,Ridhesh,Bakery,Biscuits,Krishnagiri,South,1253.0
+OD9643,2018-08-31,Haseena,Bakery,Breads & Buns,Vellore,West,1603.0
+OD6250,2018-08-29,Amrish,Bakery,Cakes,Cumbum,Central,2298.0
+OD9103,2018-08-28,Jackson,Bakery,Cakes,Perambalur,Central,1467.0
+OD9511,2018-08-28,Ridhesh,Bakery,Breads & Buns,Madurai,West,2153.0
+OD2019,2018-08-27,Jonas,Bakery,Biscuits,Viluppuram,Central,2062.0
+OD5840,2018-08-27,Ram,Bakery,Breads & Buns,Krishnagiri,West,2076.0
+OD6854,2018-08-27,Sundar,Bakery,Biscuits,Kanyakumari,West,2389.0
+OD8055,2018-08-27,Malik,Bakery,Breads & Buns,Theni,West,1960.0
+OD1547,2018-08-26,Vince,Bakery,Biscuits,Salem,Central,2478.0
+OD2920,2018-08-25,Komal,Bakery,Biscuits,Krishnagiri,South,741.0
+OD7286,2018-08-24,Jonas,Bakery,Breads & Buns,Perambalur,East,1032.0
+OD5095,2018-08-23,Aditi,Bakery,Cakes,Salem,South,2126.0
+OD425,2018-08-21,Veena,Bakery,Cakes,Karur,South,540.0
+OD827,2018-08-21,Rumaiza,Bakery,Cakes,Coimbatore,Central,681.0
+OD828,2018-08-21,Jackson,Bakery,Breads & Buns,Karur,Central,553.0
+OD1138,2018-08-21,Sudeep,Bakery,Cakes,Perambalur,West,1652.0
+OD2302,2018-08-21,Ravi,Bakery,Cakes,Chennai,West,1322.0
+OD2328,2018-08-21,Hafiz,Bakery,Cakes,Karur,West,929.0
+OD3111,2018-08-20,Willams,Bakery,Cakes,Ramanadhapuram,West,2289.0
+OD9928,2018-08-20,Shah,Bakery,Biscuits,Coimbatore,South,2371.0
+OD3480,2018-08-19,Jonas,Bakery,Breads & Buns,Tenkasi,Central,2122.0
+OD620,2018-08-18,Veena,Bakery,Biscuits,Viluppuram,East,1873.0
+OD3539,2018-08-18,Sabeela,Bakery,Breads & Buns,Pudukottai,Central,2092.0
+OD3980,2018-08-18,Malik,Bakery,Breads & Buns,Bodi,East,2116.0
+OD7752,2018-08-17,Vince,Bakery,Cakes,Kanyakumari,West,714.0
+OD9925,2018-08-17,Krithika,Bakery,Cakes,Pudukottai,South,2499.0
+OD411,2018-08-12,Krithika,Bakery,Cakes,Nagercoil,West,1531.0
+OD414,2018-08-12,Ridhesh,Bakery,Breads & Buns,Dharmapuri,West,1433.0
+OD1258,2018-08-12,Shah,Bakery,Breads & Buns,Namakkal,East,1774.0
+OD2317,2018-08-12,Sabeela,Bakery,Breads & Buns,Kanyakumari,West,1657.0
+OD7804,2018-08-12,Akash,Bakery,Cakes,Kanyakumari,West,732.0
+OD6008,2018-08-11,Muneer,Bakery,Cakes,Coimbatore,East,2148.0
+OD1611,2018-08-10,Vince,Bakery,Breads & Buns,Nagercoil,East,1785.0
+OD5655,2018-08-09,Ganesh,Bakery,Breads & Buns,Pudukottai,Central,2068.0
+OD4589,2018-08-07,Harish,Bakery,Cakes,Kanyakumari,West,2117.0
+OD7222,2018-08-07,Surya,Bakery,Breads & Buns,Krishnagiri,East,1574.0
+OD8170,2018-08-07,Amrish,Bakery,Cakes,Pudukottai,East,1148.0
+OD9565,2018-08-07,Mathew,Bakery,Biscuits,Virudhunagar,West,677.0
+OD9644,2018-08-07,Jonas,Bakery,Cakes,Virudhunagar,West,1712.0
+OD3609,2018-08-06,Arvind,Bakery,Biscuits,Tenkasi,East,1797.0
+OD9726,2018-08-06,Alan,Bakery,Biscuits,Krishnagiri,West,1386.0
+OD9987,2018-08-05,Peer,Bakery,Biscuits,Vellore,West,2199.0
+OD6079,2018-08-04,Ram,Bakery,Cakes,Kanyakumari,South,1954.0
+OD4727,2018-08-03,Amy,Bakery,Breads & Buns,Madurai,West,2279.0
+OD7345,2018-07-31,Rumaiza,Bakery,Cakes,Kanyakumari,East,2129.0
+OD1431,2018-07-29,Alan,Bakery,Biscuits,Vellore,Central,1374.0
+OD2792,2018-07-29,Suresh,Bakery,Biscuits,Cumbum,East,721.0
+OD3260,2018-07-25,Kumar,Bakery,Breads & Buns,Salem,Central,1633.0
+OD759,2018-07-23,Rumaiza,Bakery,Cakes,Salem,East,2031.0
+OD2379,2018-07-23,Ridhesh,Bakery,Breads & Buns,Trichy,West,2309.0
+OD2534,2018-07-21,Veronica,Bakery,Cakes,Dharmapuri,West,1872.0
+OD3478,2018-07-21,Esther,Bakery,Breads & Buns,Kanyakumari,Central,843.0
+OD9910,2018-07-21,Amrish,Bakery,Breads & Buns,Viluppuram,East,920.0
+OD6899,2018-07-20,Vince,Bakery,Biscuits,Bodi,Central,531.0
+OD6904,2018-07-20,Akash,Bakery,Breads & Buns,Theni,Central,1714.0
+OD5387,2018-07-18,Krithika,Bakery,Cakes,Ramanadhapuram,East,1083.0
+OD2718,2018-07-15,Willams,Bakery,Breads & Buns,Nagercoil,East,881.0
+OD2748,2018-07-15,Komal,Bakery,Breads & Buns,Tirunelveli,East,1324.0
+OD5506,2018-07-14,Aditi,Bakery,Cakes,Kanyakumari,West,1883.0
+OD6912,2018-07-13,Sheeba,Bakery,Breads & Buns,Salem,Central,1992.0
+OD6919,2018-07-13,Kumar,Bakery,Cakes,Bodi,Central,1609.0
+OD4851,2018-07-12,Jackson,Bakery,Breads & Buns,Madurai,East,1570.0
+OD1895,2018-07-10,Kumar,Bakery,Cakes,Tenkasi,West,1878.0
+OD9932,2018-07-10,Amy,Bakery,Breads & Buns,Krishnagiri,South,854.0
+OD1154,2018-07-09,Rumaiza,Bakery,Breads & Buns,Theni,Central,1154.0
+OD2276,2018-07-09,Jackson,Bakery,Cakes,Kanyakumari,West,611.0
+OD3898,2018-07-09,Ramesh,Bakery,Cakes,Dindigul,East,1809.0
+OD4926,2018-07-09,Krithika,Bakery,Breads & Buns,Bodi,West,1160.0
+OD5624,2018-07-09,Muneer,Bakery,Cakes,Bodi,West,2333.0
+OD8831,2018-07-09,Sheeba,Bakery,Breads & Buns,Coimbatore,West,1417.0
+OD3600,2018-07-08,Adavan,Bakery,Biscuits,Salem,East,774.0
+OD4636,2018-07-08,Ravi,Bakery,Cakes,Viluppuram,West,1285.0
+OD4680,2018-07-08,Shree,Bakery,Breads & Buns,Ramanadhapuram,West,1729.0
+OD5584,2018-07-08,Alan,Bakery,Cakes,Namakkal,West,2398.0
+OD4405,2018-07-07,Alan,Bakery,Breads & Buns,Madurai,West,1312.0
+OD4856,2018-07-07,Yusuf,Bakery,Cakes,Namakkal,East,1828.0
+OD5630,2018-07-05,Rumaiza,Bakery,Biscuits,Kanyakumari,West,1599.0
+OD5898,2018-07-05,Malik,Bakery,Breads & Buns,Trichy,Central,1083.0
+OD9442,2018-07-04,Sundar,Bakery,Biscuits,Bodi,South,2004.0
+OD9931,2018-07-04,Adavan,Bakery,Biscuits,Theni,South,1363.0
+OD4252,2018-07-01,Amy,Bakery,Cakes,Chennai,South,1654.0
+OD6815,2018-06-27,Sudha,Bakery,Cakes,Namakkal,West,1712.0
+OD7218,2018-06-26,Adavan,Bakery,Breads & Buns,Ooty,East,1010.0
+OD9631,2018-06-25,Hafiz,Bakery,Biscuits,Ooty,West,512.0
+OD9669,2018-06-25,Adavan,Bakery,Breads & Buns,Krishnagiri,West,1409.0
+OD1277,2018-06-24,Komal,Bakery,Biscuits,Ramanadhapuram,East,959.0
+OD7092,2018-06-24,Arutra,Bakery,Breads & Buns,Virudhunagar,Central,1586.0
+OD8522,2018-06-22,Ridhesh,Bakery,Breads & Buns,Madurai,Central,934.0
+OD9371,2018-06-22,Verma,Bakery,Breads & Buns,Ooty,East,860.0
+OD9298,2018-06-21,Hussain,Bakery,Breads & Buns,Tirunelveli,East,1513.0
+OD823,2018-06-20,Kumar,Bakery,Biscuits,Theni,East,1918.0
+OD890,2018-06-20,Rumaiza,Bakery,Breads & Buns,Salem,East,1290.0
+OD891,2018-06-20,Kumar,Bakery,Breads & Buns,Nagercoil,East,1615.0
+OD3942,2018-06-20,Sudeep,Bakery,Cakes,Salem,East,1193.0
+OD3444,2018-06-19,Sudha,Bakery,Breads & Buns,Krishnagiri,Central,1211.0
+OD1907,2018-06-18,Jonas,Bakery,Breads & Buns,Viluppuram,West,737.0
+OD2294,2018-06-16,Krithika,Bakery,Cakes,Pudukottai,West,1812.0
+OD346,2018-06-15,Willams,Bakery,Breads & Buns,Tenkasi,West,2068.0
+OD4280,2018-06-15,Sudha,Bakery,Breads & Buns,Chennai,West,850.0
+OD7502,2018-06-15,Harish,Bakery,Cakes,Viluppuram,South,1130.0
+OD7547,2018-06-15,Harish,Bakery,Breads & Buns,Viluppuram,South,565.0
+OD1677,2018-06-11,Alan,Bakery,Breads & Buns,Kanyakumari,East,1903.0
+OD2928,2018-06-11,Hussain,Bakery,Breads & Buns,Tenkasi,South,1506.0
+OD2943,2018-06-11,Shah,Bakery,Breads & Buns,Ooty,South,2280.0
+OD3485,2018-06-11,Vinne,Bakery,Cakes,Madurai,Central,2063.0
+OD8671,2018-06-11,Alan,Bakery,Biscuits,Karur,West,1919.0
+OD8911,2018-06-11,Komal,Bakery,Breads & Buns,Kanyakumari,Central,1720.0
+OD3688,2018-06-10,Mathew,Bakery,Breads & Buns,Coimbatore,East,1461.0
+OD4625,2018-06-10,Krithika,Bakery,Cakes,Namakkal,West,1172.0
+OD9534,2018-06-10,Ganesh,Bakery,Biscuits,Dindigul,West,2268.0
+OD9877,2018-06-10,Rumaiza,Bakery,Cakes,Bodi,East,1047.0
+OD1319,2018-06-08,Anu,Bakery,Biscuits,Dindigul,South,752.0
+OD1188,2018-06-07,Roshan,Bakery,Cakes,Trichy,South,1941.0
+OD2240,2018-06-05,Aditi,Bakery,Cakes,Namakkal,South,1622.0
+OD9163,2018-06-05,Arutra,Bakery,Cakes,Tenkasi,Central,1951.0
+OD1265,2018-06-03,Mathew,Bakery,Cakes,Dharmapuri,East,767.0
+OD7351,2018-06-02,James,Bakery,Biscuits,Vellore,East,2107.0
+OD9963,2018-05-30,Krithika,Bakery,Cakes,Nagercoil,West,1005.0
+OD5803,2018-05-28,Adavan,Bakery,Biscuits,Krishnagiri,East,1657.0
+OD7166,2018-05-28,Hussain,Bakery,Breads & Buns,Chennai,East,2069.0
+OD1448,2018-05-27,Hafiz,Bakery,Breads & Buns,Namakkal,Central,2424.0
+OD7577,2018-05-27,Sudha,Bakery,Breads & Buns,Bodi,South,1649.0
+OD9921,2018-05-27,Malik,Bakery,Cakes,Salem,South,2084.0
+OD5406,2018-05-26,Sharon,Bakery,Cakes,Salem,South,1885.0
+OD3378,2018-05-25,Mathew,Bakery,Cakes,Tirunelveli,Central,1965.0
+OD4957,2018-05-25,Alan,Bakery,Cakes,Chennai,East,507.0
+OD1950,2018-05-23,James,Bakery,Biscuits,Trichy,West,1650.0
+OD3533,2018-05-23,Sudeep,Bakery,Cakes,Tirunelveli,Central,1535.0
+OD1463,2018-05-22,Amrish,Bakery,Cakes,Karur,Central,2319.0
+OD2349,2018-05-22,Peer,Bakery,Breads & Buns,Dindigul,West,1331.0
+OD3479,2018-05-22,Surya,Bakery,Biscuits,Trichy,Central,924.0
+OD5111,2018-05-22,Jackson,Bakery,Cakes,Nagercoil,West,2343.0
+OD2613,2018-05-20,Arvind,Bakery,Breads & Buns,Viluppuram,Central,728.0
+OD4646,2018-05-20,Amrish,Bakery,Biscuits,Namakkal,West,610.0
+OD5686,2018-05-18,Amrish,Bakery,Biscuits,Vellore,South,2416.0
+OD7001,2018-05-18,Ramesh,Bakery,Breads & Buns,Karur,Central,1094.0
+OD7114,2018-05-18,Hussain,Bakery,Breads & Buns,Krishnagiri,Central,1358.0
+OD8915,2018-05-18,Arvind,Bakery,Biscuits,Pudukottai,Central,1542.0
+OD4127,2018-05-14,Verma,Bakery,Cakes,Chennai,South,504.0
+OD6319,2018-05-14,Krithika,Bakery,Cakes,Tirunelveli,East,986.0
+OD676,2018-05-12,Vidya,Bakery,Cakes,Bodi,Central,1204.0
+OD8810,2018-05-12,James,Bakery,Cakes,Namakkal,West,1307.0
+OD938,2018-05-11,Haseena,Bakery,Cakes,Madurai,West,1972.0
+OD4348,2018-05-11,Ramesh,Bakery,Breads & Buns,Krishnagiri,West,1509.0
+OD7996,2018-05-11,Ram,Bakery,Biscuits,Chennai,Central,809.0
+OD976,2018-05-10,Mathew,Bakery,Cakes,Chennai,East,1090.0
+OD6196,2018-05-10,Jackson,Bakery,Breads & Buns,Tenkasi,West,1700.0
+OD9651,2018-05-10,Komal,Bakery,Cakes,Theni,West,1979.0
+OD9449,2018-05-09,Arutra,Bakery,Biscuits,Chennai,South,654.0
+OD6521,2018-05-03,Arutra,Bakery,Cakes,Coimbatore,South,1791.0
+OD6526,2018-05-03,Sudeep,Bakery,Cakes,Namakkal,South,2400.0
+OD8227,2018-04-30,Adavan,Bakery,Cakes,Dindigul,East,984.0
+OD7291,2018-04-28,Jonas,Bakery,Cakes,Krishnagiri,East,1617.0
+OD1352,2018-04-23,Verma,Bakery,Biscuits,Vellore,West,698.0
+OD9930,2018-04-23,Sabeela,Bakery,Breads & Buns,Trichy,South,2034.0
+OD805,2018-04-22,Hafiz,Bakery,Cakes,Trichy,West,1736.0
+OD3508,2018-04-21,Mathew,Bakery,Biscuits,Kanyakumari,Central,1874.0
+OD4895,2018-04-21,Sheeba,Bakery,Breads & Buns,Ramanadhapuram,West,1036.0
+OD1476,2018-04-20,Harish,Bakery,Biscuits,Pudukottai,Central,990.0
+OD5530,2018-04-17,Amy,Bakery,Cakes,Dharmapuri,West,771.0
+OD9178,2018-04-16,Sharon,Bakery,Cakes,Dharmapuri,Central,585.0
+OD932,2018-04-14,Muneer,Bakery,Cakes,Theni,East,1655.0
+OD6000,2018-04-14,Suresh,Bakery,Breads & Buns,Bodi,East,2112.0
+OD1578,2018-04-12,Malik,Bakery,Biscuits,Pudukottai,East,1168.0
+OD5176,2018-04-12,Akash,Bakery,Biscuits,Coimbatore,Central,619.0
+OD838,2018-04-11,Sudeep,Bakery,Breads & Buns,Pudukottai,South,866.0
+OD9151,2018-04-11,Esther,Bakery,Cakes,Namakkal,Central,1194.0
+OD1412,2018-04-09,Hussain,Bakery,Breads & Buns,Ooty,West,2272.0
+OD2849,2018-04-09,Harish,Bakery,Breads & Buns,Tenkasi,East,1976.0
+OD2853,2018-04-09,Shree,Bakery,Breads & Buns,Ramanadhapuram,East,2448.0
+OD4531,2018-04-09,Aditi,Bakery,Cakes,Trichy,West,1852.0
+OD5535,2018-04-09,Sabeela,Bakery,Cakes,Vellore,West,1576.0
+OD8919,2018-04-09,Sudeep,Bakery,Cakes,Kanyakumari,Central,1792.0
+OD9730,2018-04-09,Willams,Bakery,Biscuits,Kanyakumari,West,2393.0
+OD1250,2018-04-06,Ramesh,Bakery,Cakes,Trichy,Central,976.0
+OD8259,2018-04-06,Adavan,Bakery,Breads & Buns,Viluppuram,South,2189.0
+OD6169,2018-04-05,Sundar,Bakery,Breads & Buns,Kanyakumari,West,1060.0
+OD7404,2018-04-05,Vince,Bakery,Cakes,Nagercoil,East,1216.0
+OD3320,2018-04-03,Alan,Bakery,Breads & Buns,Madurai,Central,841.0
+OD469,2018-03-31,Adavan,Bakery,Biscuits,Viluppuram,Central,1224.0
+OD6714,2018-03-31,Willams,Bakery,Breads & Buns,Tirunelveli,South,2396.0
+OD8027,2018-03-31,Sabeela,Bakery,Breads & Buns,Bodi,South,1302.0
+OD1372,2018-03-30,Sabeela,Bakery,Biscuits,Namakkal,West,2159.0
+OD2543,2018-03-30,Harish,Bakery,Cakes,Vellore,West,607.0
+OD7584,2018-03-28,Shah,Bakery,Cakes,Namakkal,South,550.0
+OD1468,2018-03-27,Arvind,Bakery,Breads & Buns,Kanyakumari,Central,603.0
+OD1512,2018-03-27,Sharon,Bakery,Breads & Buns,Vellore,Central,1871.0
+OD2873,2018-03-27,Vince,Bakery,Breads & Buns,Krishnagiri,South,534.0
+OD1051,2018-03-26,Peer,Bakery,Breads & Buns,Karur,East,1838.0
+OD7022,2018-03-26,Amy,Bakery,Breads & Buns,Bodi,Central,1607.0
+OD9920,2018-03-26,Mathew,Bakery,Breads & Buns,Theni,South,1790.0
+OD2384,2018-03-25,Harish,Bakery,Breads & Buns,Tirunelveli,West,1717.0
+OD2658,2018-03-25,Sharon,Bakery,Breads & Buns,Trichy,Central,2351.0
+OD3342,2018-03-23,Surya,Bakery,Biscuits,Dindigul,Central,1724.0
+OD4906,2018-03-23,Surya,Bakery,Cakes,Tirunelveli,West,2099.0
+OD8423,2018-03-23,Ravi,Bakery,Biscuits,Tirunelveli,West,701.0
+OD9668,2018-03-21,Hafiz,Bakery,Biscuits,Tenkasi,West,1899.0
+OD5270,2018-03-20,Harish,Bakery,Breads & Buns,Perambalur,East,566.0
+OD8316,2018-03-20,Roshan,Bakery,Biscuits,Bodi,West,1276.0
+OD1350,2018-03-19,James,Bakery,Breads & Buns,Namakkal,West,1941.0
+OD1408,2018-03-19,Sharon,Bakery,Biscuits,Madurai,West,1078.0
+OD3084,2018-03-19,Sundar,Bakery,Cakes,Ramanadhapuram,West,1375.0
+OD3124,2018-03-19,Sudha,Bakery,Biscuits,Cumbum,West,2060.0
+OD787,2018-03-17,Anu,Bakery,Breads & Buns,Coimbatore,West,1787.0
+OD2709,2018-03-17,Veena,Bakery,Cakes,Krishnagiri,East,1310.0
+OD7841,2018-03-16,Ramesh,Bakery,Cakes,Nagercoil,West,1826.0
+OD2086,2018-03-13,Amrish,Bakery,Biscuits,Tirunelveli,East,968.0
+OD9743,2018-03-13,Muneer,Bakery,Breads & Buns,Kanyakumari,Central,1351.0
+OD2559,2018-03-12,Haseena,Bakery,Breads & Buns,Tenkasi,West,1666.0
+OD3093,2018-03-12,Sharon,Bakery,Breads & Buns,Bodi,West,1717.0
+OD5107,2018-03-11,Sudeep,Bakery,Breads & Buns,Pudukottai,West,2191.0
+OD4176,2018-03-10,Harish,Bakery,Biscuits,Pudukottai,South,635.0
+OD5415,2018-03-07,Haseena,Bakery,Biscuits,Virudhunagar,South,1941.0
+OD9754,2018-03-07,Kumar,Bakery,Breads & Buns,Namakkal,West,2264.0
+OD4253,2018-03-06,Amrish,Bakery,Biscuits,Tenkasi,South,1107.0
+OD5527,2018-03-03,Suresh,Bakery,Cakes,Perambalur,West,1841.0
+OD8470,2018-03-02,Muneer,Bakery,Cakes,Nagercoil,Central,2238.0
+OD8927,2018-03-02,Sabeela,Bakery,Biscuits,Tirunelveli,Central,2139.0
+OD3608,2018-02-28,Sudha,Bakery,Biscuits,Dindigul,East,2172.0
+OD1756,2018-02-25,Aditi,Bakery,Breads & Buns,Ramanadhapuram,South,1688.0
+OD3992,2018-02-24,Sheeba,Bakery,Biscuits,Chennai,East,605.0
+OD9663,2018-02-20,Sabeela,Bakery,Breads & Buns,Dindigul,West,527.0
+OD8792,2018-02-19,Jonas,Bakery,Biscuits,Trichy,West,767.0
+OD8041,2018-02-18,Ganesh,Bakery,Cakes,Karur,West,1735.0
+OD9236,2018-02-17,Vince,Bakery,Breads & Buns,Trichy,East,1364.0
+OD3704,2018-02-13,Vince,Bakery,Biscuits,Madurai,East,1634.0
+OD4394,2018-02-13,Vinne,Bakery,Biscuits,Dharmapuri,West,1184.0
+OD6547,2018-02-12,Yadav,Bakery,Cakes,Nagercoil,West,1900.0
+OD7770,2018-02-12,Rumaiza,Bakery,Biscuits,Ooty,West,2374.0
+OD9485,2018-02-12,Harish,Bakery,Breads & Buns,Ramanadhapuram,South,512.0
+OD7730,2018-02-11,Jonas,Bakery,Cakes,Kanyakumari,West,1069.0
+OD8030,2018-02-11,Ravi,Bakery,Cakes,Tenkasi,South,2128.0
+OD1999,2018-02-10,Shah,Bakery,Breads & Buns,Karur,West,2399.0
+OD4754,2018-02-10,Suresh,Bakery,Biscuits,Krishnagiri,West,2018.0
+OD8414,2018-02-10,Sabeela,Bakery,Cakes,Nagercoil,South,2229.0
+OD702,2018-02-09,Komal,Bakery,Breads & Buns,Ooty,East,2086.0
+OD7143,2018-02-09,Sudha,Bakery,Breads & Buns,Theni,East,2222.0
+OD4384,2018-02-05,Arvind,Bakery,Biscuits,Krishnagiri,West,733.0
+OD7777,2018-02-03,Aditi,Bakery,Breads & Buns,Madurai,West,723.0
+OD4488,2018-02-02,Sharon,Bakery,Breads & Buns,Dindigul,West,1019.0
+OD1778,2018-01-30,Shah,Bakery,Breads & Buns,Namakkal,South,892.0
+OD5231,2018-01-30,Verma,Bakery,Biscuits,Cumbum,Central,522.0
+OD2606,2018-01-29,Yusuf,Bakery,Breads & Buns,Tenkasi,Central,1467.0
+OD4774,2018-01-29,Ravi,Bakery,Biscuits,Chennai,West,2494.0
+OD7593,2018-01-23,Krithika,Bakery,Cakes,Tenkasi,West,1133.0
+OD7703,2018-01-23,Veronica,Bakery,Biscuits,Dindigul,West,1768.0
+OD733,2018-01-21,Yadav,Bakery,Breads & Buns,Virudhunagar,West,1405.0
+OD2046,2018-01-20,Malik,Bakery,Biscuits,Perambalur,Central,938.0
+OD3730,2018-01-19,Adavan,Bakery,Biscuits,Tenkasi,East,1015.0
+OD2196,2018-01-15,Jackson,Bakery,Biscuits,Krishnagiri,East,1821.0
+OD9576,2018-01-15,Hussain,Bakery,Biscuits,Salem,West,608.0
+OD2245,2018-01-14,Ridhesh,Bakery,Breads & Buns,Karur,South,2473.0
+OD4229,2018-01-14,Akash,Bakery,Biscuits,Pudukottai,South,1707.0
+OD7953,2018-01-14,Sundar,Bakery,Cakes,Theni,West,2204.0
+OD9839,2018-01-14,Vinne,Bakery,Breads & Buns,Namakkal,Central,569.0
+OD260,2018-01-12,Shree,Bakery,Breads & Buns,Salem,East,2114.0
+OD1060,2018-01-12,Sudha,Bakery,Biscuits,Tirunelveli,East,1436.0
+OD1811,2018-01-12,Akash,Bakery,Breads & Buns,Kanyakumari,West,2073.0
+OD4003,2018-01-12,Akash,Bakery,Biscuits,Vellore,East,1212.0
+OD4629,2018-01-12,Jonas,Bakery,Biscuits,Ramanadhapuram,West,1579.0
+OD6161,2018-01-12,Ridhesh,Bakery,Breads & Buns,Nagercoil,West,1250.0
+OD6997,2018-01-12,Arutra,Bakery,Breads & Buns,Krishnagiri,Central,2106.0
+OD7710,2018-01-12,Yusuf,Bakery,Biscuits,Tirunelveli,West,1583.0
+OD3115,2018-01-11,Yadav,Bakery,Biscuits,Perambalur,West,506.0
+OD567,2018-01-10,Ridhesh,Bakery,Biscuits,Virudhunagar,West,2207.0
+OD1155,2018-01-09,Peer,Bakery,Cakes,Perambalur,Central,665.0
+OD1798,2018-01-05,Roshan,Bakery,Breads & Buns,Viluppuram,South,1341.0
+OD3473,2018-01-01,Sheeba,Bakery,Breads & Buns,Namakkal,Central,2137.0

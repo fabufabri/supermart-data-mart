@@ -1,0 +1,3 @@
+﻿ID_BUG,Fecha,Descripcion,Pruebas_realizadas,Resultado,Evidencias,Estado
+BUG-001,02/12/2026,Detalle de ventas agrupado incorrectamente,Consulta individual; filtros 2018 y Bakery; visualizacion de 8 columnas; exportacion CSV con 8 columnas,APROBADO,RETEST-BUG-001_tabla_detalle_ventas.png; RETEST-BUG-001_filtros_2018_Bakery.png; RETEST-BUG-001_detalle_filtrado.csv,CERRADO
+BUG-008,02/12/2026,Credencial de PostgreSQL expuesta en docker-compose.yml e historial de Git,Proteccion de credenciales; validacion Docker Compose; conexion PostgreSQL; consulta de integridad de 9994 registros,APROBADO,RETEST-BUG-008.txt,CERRADO
