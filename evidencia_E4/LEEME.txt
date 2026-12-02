@@ -1,0 +1,16 @@
+﻿EVIDENCIAS - ENTREGABLE 4 | SUPERmart DATA MART
+
+Estructura organizada por tipo de prueba:
+- 00_linea_base: estado inicial, dependencias, diferencias previas y transcripción de sesión. La transcripción fue saneada para reemplazar la contraseña de prueba por [REDACTADO].
+- 01_funcionales: evidencias CP-F01 a CP-F15.
+- 02_validacion_datos: evidencias CP-V01 a CP-V06 y archivos CSV de prueba.
+- 03_interfaz_rendimiento: evidencias CP-U01 a CP-U04.
+- 04_seguridad: evidencias CP-S01 a CP-S08 disponibles.
+- 05_bugs_retest: reservado para registro de defectos y retesteos; todavía no se incluyeron capturas/archivos porque no se encontraron en el ZIP original.
+
+IMPORTANTE:
+1. La clasificación se hizo por el prefijo del nombre del archivo.
+2. No se crearon evidencias que no estuvieran en el ZIP original.
+3. Los casos sin captura siguen necesitando su evidencia o una justificación en el informe.
+4. Antes de publicar en GitHub, revisar que no haya otras credenciales en archivos del proyecto y rotar cualquier contraseña que haya sido expuesta.
+5. La conversión a UTF-8 se aplicó a dependencias.txt y cambios_preexistentes.diff.

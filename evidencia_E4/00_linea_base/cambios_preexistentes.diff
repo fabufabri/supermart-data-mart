@@ -1,0 +1,23 @@
+﻿diff --git a/requirements.txt b/requirements.txt
+index e69de29..4f750bc 100644
+Binary files a/requirements.txt and b/requirements.txt differ
+diff --git a/sql/02_load_data.sql b/sql/02_load_data.sql
+index 6ad6c93..3dbcbc2 100644
+--- a/sql/02_load_data.sql
++++ b/sql/02_load_data.sql
+@@ -19,14 +19,7 @@ CREATE TEMP TABLE staging_ventas (
+ );
+ 
+ -- Carga del archivo CSV dentro del contenedor PostgreSQL
+-\copy staging_ventas
+-FROM '/tmp/supermart.csv'
+-WITH (
+-    FORMAT csv,
+-    HEADER true,
+-    DELIMITER ',',
+-    QUOTE '"'
+-);
++\copy staging_ventas FROM '/tmp/supermart.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', QUOTE '"')
+ 
+ -- Carga de la dimensiÃ³n de fecha.
+ -- El dataset contiene dos formatos:

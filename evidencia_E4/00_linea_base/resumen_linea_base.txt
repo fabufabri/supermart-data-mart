@@ -1,0 +1,11 @@
+Fecha de línea base: 01/12/2026
+Commit: 1783ba942aa509677457a3ad6fc0a64ffb23aa2d
+Python: 3.14.10
+Entorno virtual: .venv
+Archivos modificados previamente: requirements.txt, sql/02_load_data.sql
+Advertencias pip check:
+- charset-normalizer 3.5.2
+- MarkupSafe 3.0.4
+- pillow 12.3.0
+- SQLAlchemy 2.1.5
+- websockets 17.3

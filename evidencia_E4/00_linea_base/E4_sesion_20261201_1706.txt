@@ -1,0 +1,1593 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261201170659
+Nombre de usuario: Fabufabri\Fabricio
+Usuario RunAs: Fabufabri\Fabricio
+Nombre de la configuración: 
+Máquina: FABUFABRI (Microsoft Windows NT 10.0.26300.0)
+Aplicación host: C:\WINDOWS\system32\WindowsPowerShell\v1.0\PowerShell_ISE.exe
+Id. de proceso: 8740
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es .\evidencia_E4\00_linea_base\E4_sesion_20261201_1706.txt
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> git rev-parse HEAD
+git status --short
+git : fatal: detected dubious ownership in repository at 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+En línea: 1 Carácter: 1
++ git rev-parse HEAD
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: detected...mart-data-mart':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+git : fatal: detected dubious ownership in repository at 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+En línea: 1 Carácter: 1
++ git rev-parse HEAD
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: detected...mart-data-mart':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+'G:/universidad/inteligencia de negocios/supermart-data-mart' is owned by:
+'G:/universidad/inteligencia de negocios/supermart-data-mart' is owned by:
+	(inconvertible) (S-1-5-21-2391067734-3568700729-3879203035-1001)
+	(inconvertible) (S-1-5-21-2391067734-3568700729-3879203035-1001)
+but the current user is:
+but the current user is:
+	Fabufabri/Fabricio (S-1-5-21-3285629056-3775921149-2980085060-1001)
+	Fabufabri/Fabricio (S-1-5-21-3285629056-3775921149-2980085060-1001)
+To add an exception for this directory, call:
+To add an exception for this directory, call:
+
+
+	git config --global --add safe.directory 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+	git config --global --add safe.directory 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+git : fatal: detected dubious ownership in repository at 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+En línea: 2 Carácter: 1
++ git status --short
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: detected...mart-data-mart':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+git : fatal: detected dubious ownership in repository at 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+En línea: 2 Carácter: 1
++ git status --short
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: detected...mart-data-mart':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+'G:/universidad/inteligencia de negocios/supermart-data-mart' is owned by:
+'G:/universidad/inteligencia de negocios/supermart-data-mart' is owned by:
+	(inconvertible) (S-1-5-21-2391067734-3568700729-3879203035-1001)
+	(inconvertible) (S-1-5-21-2391067734-3568700729-3879203035-1001)
+but the current user is:
+but the current user is:
+	Fabufabri/Fabricio (S-1-5-21-3285629056-3775921149-2980085060-1001)
+	Fabufabri/Fabricio (S-1-5-21-3285629056-3775921149-2980085060-1001)
+To add an exception for this directory, call:
+To add an exception for this directory, call:
+
+
+	git config --global --add safe.directory 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+	git config --global --add safe.directory 'G:/universidad/inteligencia de negocios/supermart-data-mart'
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> python --version
+python -m pip freeze
+Python 3.14.10
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker compose ps
+NAME                 IMAGE         COMMAND                  SERVICE    CREATED       STATUS       PORTS
+supermart_postgres   postgres:16   "docker-entrypoint.sâ€¦"   postgres   5 hours ago   Up 5 hours   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker exec supermart_postgres pg_isready -U supermart -d supermart
+/var/run/postgresql:5432 - accepting connections
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker exec supermart_postgres psql -U supermart -d supermart -c "SELECT COUNT(*) AS total_ventas FROM fact_ventas;"
+ total_ventas
+--------------
+         9994
+(1 row)
+
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> git config --global --add safe.directory "G:/universidad/inteligencia de negocios/supermart-data-mart"
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> git rev-parse HEAD
+1783ba942aa509677457a3ad6fc0a64ffb23aa2d
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> git status --short
+ M requirements.txt
+ M sql/02_load_data.sql
+?? evidencia_E4/
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> cls
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> git rev-parse HEAD
+git status --short
+1783ba942aa509677457a3ad6fc0a64ffb23aa2d
+ M requirements.txt
+ M sql/02_load_data.sql
+?? evidencia_E4/
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> python --version
+python -m pip freeze
+Python 3.14.10
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> python --version
+python -m pip freeze
+Python 3.14.10
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker compose ps
+NAME                 IMAGE         COMMAND                  SERVICE    CREATED       STATUS       PORTS
+supermart_postgres   postgres:16   "docker-entrypoint.sâ€¦"   postgres   5 hours ago   Up 5 hours   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker exec supermart_postgres pg_isready -U supermart -d supermart
+/var/run/postgresql:5432 - accepting connections
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> docker exec supermart_postgres psql -U supermart -d supermart -c "SELECT COUNT(*) AS total_ventas FROM fact_ventas;"
+ total_ventas
+--------------
+         9994
+(1 row)
+
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Cambio de directiva de ejecución
+La directiva de ejecución te ayuda a protegerte de scripts en los que no confías. Si cambias dicha directiva, podrías exponerte a los riesgos de seguridad descritos en el tema de la Ayuda about_Execution_Policies en https:/go.microsoft.com/fwlink/?LinkID=135170. ¿Quieres cambiar la directiva de ejecución?
+&Sí  Sí a t&odo  &No  No a &todo  S&uspender
+N
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> .\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1 : No se puede cargar el archivo G:\universidad\inteligencia de 
+negocios\supermart-data-mart\.venv\Scripts\Activate.ps1 porque la ejecución de scripts está deshabilitada en este 
+sistema. Para obtener más información, consulta el tema about_Execution_Policies en 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+En línea: 1 Carácter: 1
++ .\.venv\Scripts\Activate.ps1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+.\.venv\Scripts\Activate.ps1 : No se puede cargar el archivo G:\universidad\inteligencia de negocios\supermart-data-mart\.venv\Scripts\Activate.ps1 porque la ejecución de scripts
+está deshabilitada en este sistema. Para obtener más información, consulta el tema about_Execution_Policies en https:/go.microsoft.com/fwlink/?LinkID=135170.
+En línea: 1 Carácter: 1
++ .\.venv\Scripts\Activate.ps1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+PS G:\universidad\inteligencia de negocios\supermart-data-mart> .\.venv\Scripts\Activate.ps1
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python --version
+Python 3.14.10
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python -c "import sys; print(sys.executable)"
+G:\universidad\inteligencia de negocios\supermart-data-mart\.venv\Scripts\python.exe
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) git config --global --add safe.directory "G:/universidad/inteligencia de negocios/supermart-data-mart"
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) git rev-parse HEAD
+git status --short
+1783ba942aa509677457a3ad6fc0a64ffb23aa2d
+ M requirements.txt
+ M sql/02_load_data.sql
+?? evidencia_E4/
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python -m pip freeze > .\evidencia_E4\00_linea_base\dependencias.txt
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="altair==6.3.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="anyio==4.15.1"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="attrs==26.1.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="certifi==2026.10.19"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="charset-normalizer==3.5.2"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="click==8.5.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="h11==0.16.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="idna==3.20"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="itsdangerous==2.2.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="Jinja2==3.1.6"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="jsonschema==4.26.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="jsonschema-specifications==2025.9.1"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="MarkupSafe==3.0.4"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="narwhals==2.27.1"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="numpy==2.5.5"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="packaging==26.3"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="pandas==3.1.2"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="pillow==12.3.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="protobuf==7.36.2"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="psycopg==3.3.6"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="psycopg-binary==3.3.6"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="pyarrow==26.0.1"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="pydeck==0.9.3"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="python-dateutil==2.9.0.post0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="python-multipart==0.0.32"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="referencing==0.37.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="requests==2.34.2"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="rpds-py==2026.9.1"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="six==1.17.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="SQLAlchemy==2.1.5"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="starlette==1.9.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="streamlit==1.66.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="typing_extensions==4.16.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="tzdata==2026.5"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="urllib3==2.8.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="uvicorn==0.54.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="watchdog==6.0.0"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="websockets==17.3"
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python -m pip check
+charset-normalizer 3.5.2 is not supported on this platform
+MarkupSafe 3.0.4 is not supported on this platform
+pillow 12.3.0 is not supported on this platform
+SQLAlchemy 2.1.5 is not supported on this platform
+websockets 17.3 is not supported on this platform
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) cls
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) git diff -- requirements.txt sql/02_load_data.sql > .\evidencia_E4\00_linea_base\cambios_preexistentes.diff
+
+@"
+Fecha de línea base: 01/12/2026
+Commit: 1783ba942aa509677457a3ad6fc0a64ffb23aa2d
+Python: 3.14.10
+Entorno virtual: .venv
+Archivos modificados previamente: requirements.txt, sql/02_load_data.sql
+Advertencias pip check:
+- charset-normalizer 3.5.2
+- MarkupSafe 3.0.4
+- pillow 12.3.0
+- SQLAlchemy 2.1.5
+- websockets 17.3
+"@ | Set-Content .\evidencia_E4\00_linea_base\resumen_linea_base.txt
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="diff --git a/requirements.txt b/requirements.txt"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="index e69de29..4f750bc 100644"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="Binary files a/requirements.txt and b/requirements.txt differ"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="diff --git a/sql/02_load_data.sql b/sql/02_load_data.sql"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="index 6ad6c93..3dbcbc2 100644"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="--- a/sql/02_load_data.sql"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="+++ b/sql/02_load_data.sql"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="@@ -19,14 +19,7 @@ CREATE TEMP TABLE staging_ventas ("
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" );"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" "
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" -- Carga del archivo CSV dentro del contenedor PostgreSQL"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-\copy staging_ventas"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-FROM '/tmp/supermart.csv'"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-WITH ("
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-    FORMAT csv,"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-    HEADER true,"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-    DELIMITER ',',"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-    QUOTE '"'"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="-);"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor="+\copy staging_ventas FROM '/tmp/supermart.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', QUOTE '"')"
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" "
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" -- Carga de la dimensiÃ³n de fecha."
+>> EnlaceDeParámetros(Out-File): nombre="InputObject"; valor=" -- El dataset contiene dos formatos:"
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) docker compose ps
+NAME                 IMAGE         COMMAND                  SERVICE    CREATED       STATUS       PORTS
+supermart_postgres   postgres:16   "docker-entrypoint.sâ€¦"   postgres   5 hours ago   Up 5 hours   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) cls
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) $env:DB_HOST="localhost"
+$env:DB_PORT="5432"
+$env:DB_NAME="supermart"
+$env:DB_USER="supermart"
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python -m streamlit run app/app.py --server.headless=true --browser.gatherUsageStats=false
+python : 2026-12-01 17:23:36.227 Uvicorn server started on :::8502
+En línea: 1 Carácter: 1
++ python -m streamlit run app/app.py --server.headless=true --browser.g ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01 17:2...rted on :::8502:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+python : 2026-12-01 17:23:36.227 Uvicorn server started on :::8502
+En línea: 1 Carácter: 1
++ python -m streamlit run app/app.py --server.headless=true --browser.g ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01 17:2...rted on :::8502:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://192.168.100.103:8502
+  External URL: http://157.100.106.239:8502
+
+(.venv) ErrorTerminación(): "Se ha detenido la canalización."
+>> ErrorTerminación(): "Se ha detenido la canalización."
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) docker compose ps
+Get-NetTCPConnection -LocalPort 8501,8502 -State Listen -ErrorAction SilentlyContinue
+NAME                 IMAGE         COMMAND                  SERVICE    CREATED       STATUS       PORTS
+supermart_postgres   postgres:16   "docker-entrypoint.sâ€¦"   postgres   5 hours ago   Up 5 hours   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+PS G:\universidad\inteligencia de negocios\supermart-data-mart>
+(.venv) python -m streamlit run app/app.py --server.port 8502 --server.headless=true --browser.gatherUsageStats=false
+python : 2026-12-01 17:37:48.240 Uvicorn server started on :::8502
+En línea: 1 Carácter: 1
++ python -m streamlit run app/app.py --server.port 8502 --server.headle ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01 17:3...rted on :::8502:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+python : 2026-12-01 17:37:48.240 Uvicorn server started on :::8502
+En línea: 1 Carácter: 1
++ python -m streamlit run app/app.py --server.port 8502 --server.headle ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01 17:3...rted on :::8502:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://192.168.100.103:8502
+  External URL: http://157.100.106.239:8502
+
+2026-12-01 17:37:56.773 Please replace `use_container_width` with `width`.
+2026-12-01 17:37:56.773 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:38:52.921 Please replace `use_container_width` with `width`.
+2026-12-01 17:38:52.921 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:41:14.732 Please replace `use_container_width` with `width`.
+2026-12-01 17:41:14.732 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:41:39.778 Please replace `use_container_width` with `width`.
+2026-12-01 17:41:39.778 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:41:40.768 Please replace `use_container_width` with `width`.
+2026-12-01 17:41:40.768 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:57:57.001 Please replace `use_container_width` with `width`.
+2026-12-01 17:57:57.001 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:57:58.077 Please replace `use_container_width` with `width`.
+2026-12-01 17:57:58.077 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:58:00.189 Please replace `use_container_width` with `width`.
+2026-12-01 17:58:00.189 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:14.449 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:14.449 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:36.641 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:36.641 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:39.377 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:39.377 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:43.618 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:43.618 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:44.984 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:44.984 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:47.022 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:47.022 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 17:59:49.377 Please replace `use_container_width` with `width`.
+2026-12-01 17:59:49.377 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:01:41.147 Please replace `use_container_width` with `width`.
+2026-12-01 18:01:41.147 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:01:48.961 Please replace `use_container_width` with `width`.
+2026-12-01 18:01:48.961 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:02:05.502 Please replace `use_container_width` with `width`.
+2026-12-01 18:02:05.502 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:09.154 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:09.154 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:10.545 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:10.545 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:11.432 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:11.432 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:12.725 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:12.725 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:14.417 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:14.417 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:15.170 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:15.170 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:16.185 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:16.185 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:17.040 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:17.040 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:18.518 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:18.518 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:19.365 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:19.365 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:22.737 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:22.737 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:27.983 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:27.983 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:29.250 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:29.250 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:31.033 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:31.033 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:32.417 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:32.417 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:33.508 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:33.508 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:34.950 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:34.950 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:37.672 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:37.672 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:39.201 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:39.201 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:39.945 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:39.945 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:16:41.902 Please replace `use_container_width` with `width`.
+2026-12-01 18:16:41.902 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:24:58.845 Please replace `use_container_width` with `width`.
+2026-12-01 18:24:58.845 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:08.268 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:08.268 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:10.934 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:10.934 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:17.463 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:17.463 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:35.748 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:35.748 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:39.849 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:39.849 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:50.069 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:50.069 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:25:51.032 Please replace `use_container_width` with `width`.
+2026-12-01 18:25:51.032 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:34:07.940 Please replace `use_container_width` with `width`.
+2026-12-01 18:34:07.940 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:48:51.230 Please replace `use_container_width` with `width`.
+2026-12-01 18:48:51.230 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:48:53.069 Please replace `use_container_width` with `width`.
+2026-12-01 18:48:53.069 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:48:54.021 Please replace `use_container_width` with `width`.
+2026-12-01 18:48:54.021 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:48:55.175 Please replace `use_container_width` with `width`.
+2026-12-01 18:48:55.175 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:00.353 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:00.353 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:01.240 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:01.240 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:02.380 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:02.380 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:03.564 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:03.564 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:05.162 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:05.162 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:49:06.956 Please replace `use_container_width` with `width`.
+2026-12-01 18:49:06.956 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:52:58.160 Please replace `use_container_width` with `width`.
+2026-12-01 18:52:58.160 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:05.506 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:05.506 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:07.362 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:07.362 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:08.569 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:08.569 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:11.372 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:11.372 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:16.760 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:16.760 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:17.819 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:17.819 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:53:20.777 Please replace `use_container_width` with `width`.
+2026-12-01 18:53:20.777 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:54:53.940 Please replace `use_container_width` with `width`.
+2026-12-01 18:54:53.940 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:54:55.376 Please replace `use_container_width` with `width`.
+2026-12-01 18:54:55.376 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:54:56.549 Please replace `use_container_width` with `width`.
+2026-12-01 18:54:56.549 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 18:55:11.996 Please replace `use_container_width` with `width`.
+2026-12-01 18:55:11.996 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:03:10.553 Please replace `use_container_width` with `width`.
+2026-12-01 19:03:10.553 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:03:12.285 Please replace `use_container_width` with `width`.
+2026-12-01 19:03:12.285 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:03:14.334 Please replace `use_container_width` with `width`.
+2026-12-01 19:03:14.334 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:25:06.332 Please replace `use_container_width` with `width`.
+2026-12-01 19:25:06.332 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:25:07.652 Please replace `use_container_width` with `width`.
+2026-12-01 19:25:07.652 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:27:48.600 Please replace `use_container_width` with `width`.
+2026-12-01 19:27:48.600 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:27:50.470 Please replace `use_container_width` with `width`.
+2026-12-01 19:27:50.470 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:30:36.702 Please replace `use_container_width` with `width`.
+2026-12-01 19:30:36.702 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:30:51.247 Please replace `use_container_width` with `width`.
+2026-12-01 19:30:51.247 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:31:15.384 Please replace `use_container_width` with `width`.
+2026-12-01 19:31:15.384 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:41:04.171 Please replace `use_container_width` with `width`.
+2026-12-01 19:41:04.171 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:41:26.195 Please replace `use_container_width` with `width`.
+2026-12-01 19:41:26.195 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:41:35.727 Please replace `use_container_width` with `width`.
+2026-12-01 19:41:35.727 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:41:36.068 Please replace `use_container_width` with `width`.
+2026-12-01 19:41:36.068 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:43:23.219 Please replace `use_container_width` with `width`.
+2026-12-01 19:43:23.219 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:43:25.586 Please replace `use_container_width` with `width`.
+2026-12-01 19:43:25.586 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:43:43.986 Please replace `use_container_width` with `width`.
+2026-12-01 19:43:43.986 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:43:48.296 Please replace `use_container_width` with `width`.
+2026-12-01 19:43:48.296 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:43:51.745 Please replace `use_container_width` with `width`.
+2026-12-01 19:43:51.745 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 19:45:33.131 Please replace `use_container_width` with `width`.
+2026-12-01 19:45:33.131 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 22:33:50.098 Please replace `use_container_width` with `width`.
+2026-12-01 22:33:50.098 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:01:07.496 Please replace `use_container_width` with `width`.
+2026-12-01 23:01:07.496 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:15.550 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:15.550 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:19.161 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:19.161 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:20.296 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:20.296 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:27.575 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:27.575 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:29.200 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:29.200 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:30.432 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:30.432 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:31.087 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:31.087 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:31.699 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:31.699 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:32.329 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:32.329 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:33.593 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:33.593 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:35.124 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:35.124 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:36.242 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:36.242 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:37.749 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:37.749 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:15:38.780 Please replace `use_container_width` with `width`.
+2026-12-01 23:15:38.780 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:18:01.848 Please replace `use_container_width` with `width`.
+2026-12-01 23:18:01.848 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:18:05.088 Please replace `use_container_width` with `width`.
+2026-12-01 23:18:05.088 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:18:06.775 Please replace `use_container_width` with `width`.
+2026-12-01 23:18:06.775 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:20:16.367 Please replace `use_container_width` with `width`.
+2026-12-01 23:20:16.367 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:20:18.481 Please replace `use_container_width` with `width`.
+2026-12-01 23:20:18.481 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:23:17.988 Please replace `use_container_width` with `width`.
+2026-12-01 23:23:17.988 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:23:18.601 Please replace `use_container_width` with `width`.
+2026-12-01 23:23:18.601 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:23:19.290 Please replace `use_container_width` with `width`.
+2026-12-01 23:23:19.290 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:23:24.914 Please replace `use_container_width` with `width`.
+2026-12-01 23:23:24.914 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:23:26.574 Please replace `use_container_width` with `width`.
+2026-12-01 23:23:26.574 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:26:52.762 Please replace `use_container_width` with `width`.
+2026-12-01 23:26:52.762 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:20.960 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:20.960 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:22.761 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:22.761 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:25.020 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:25.020 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:28.639 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:28.639 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:37.397 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:37.397 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:42.710 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:42.710 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:27:44.735 Please replace `use_container_width` with `width`.
+2026-12-01 23:27:44.735 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:29:05.913 Please replace `use_container_width` with `width`.
+2026-12-01 23:29:05.913 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:29:08.205 Please replace `use_container_width` with `width`.
+2026-12-01 23:29:08.205 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:29:22.095 Please replace `use_container_width` with `width`.
+2026-12-01 23:29:22.095 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-01 23:32:20.669 Please replace `use_container_width` with `width`.
+2026-12-01 23:32:20.669 Please replace `use_container_width` with `width`.
+
+
+`use_container_width` will be removed after 2025-12-31.
+`use_container_width` will be removed after 2025-12-31.
+
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261201235436
+**********************

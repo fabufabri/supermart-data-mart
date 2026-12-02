@@ -19,14 +19,7 @@ CREATE TEMP TABLE staging_ventas (
 );
 
 -- Carga del archivo CSV dentro del contenedor PostgreSQL
-\copy staging_ventas
-FROM '/tmp/supermart.csv'
-WITH (
-    FORMAT csv,
-    HEADER true,
-    DELIMITER ',',
-    QUOTE '"'
-);
+\copy staging_ventas FROM '/tmp/supermart.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', QUOTE '"')
 
 -- Carga de la dimensión de fecha.
 -- El dataset contiene dos formatos:
