@@ -1,0 +1,32 @@
+﻿RETEST-BUG-008 - Validacion de correccion de credenciales
+Fecha: 02/12/2026
+Proyecto: Supermart Data Mart
+Resultado: APROBADO
+
+Defecto original:
+Credencial de PostgreSQL expuesta en docker-compose.yml e historial de Git.
+
+Correcciones verificadas:
+1. La variable POSTGRES_PASSWORD se obtiene desde .env.
+2. El archivo .env esta excluido mediante .gitignore.
+3. La credencial anterior no aparece en el historial publicado.
+4. docker-compose.yml no contiene la credencial anterior.
+5. docker compose config --quiet finaliza correctamente.
+6. El contenedor supermart_postgres esta activo.
+7. PostgreSQL acepta conexiones.
+8. La autenticacion mediante la nueva contraseña fue comprobada.
+9. La consulta SELECT COUNT(*) FROM fact_ventas devolvio 9994.
+
+Evidencia:
+- .env ignorado por Git.
+- Busqueda de credencial anterior sin coincidencias.
+- Configuracion Docker Compose validada.
+- PostgreSQL aceptando conexiones.
+- Consulta SQL ejecutada correctamente: 9994 registros.
+
+Conclusion:
+La correccion del defecto BUG-008 fue verificada satisfactoriamente.
+Se aprueba el re-test.
+
+Nota:
+No se incluye ninguna contraseña ni dato secreto en este registro.
